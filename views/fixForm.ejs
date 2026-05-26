@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>새로 산 자동차를 추가하세요</h1>
+  <form action="/fix?_id=<%=car._id%>" method="post">
+    <label for="name">name</label><input id="name" name="name" type="text" value=<%=car.name%>><br>
+    <label for="price">price</label><input id="price" name="price" type="text" value=<%=car.price%>><br>
+    <label for="year">year</label><input id="year" name="year" type="text" value=<%=car.year%>><br>
+    <label for="company">company</label><input id="company" name="company" type="text" value=<%=car.company%>><br>
+    <input type="submit" value="저장">
+  </form>
+</body>
+</html>
